@@ -242,6 +242,7 @@ details li { margin-bottom: .4rem; }
 
 .edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
 .edu { display: flex; gap: 1rem; align-items: flex-start; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.5rem; }
+.edu-logo { width: 56px; height: 56px; object-fit: contain; flex-shrink: 0; }
 .edu i { font-size: 1.6rem; color: var(--accent); line-height: 1; }
 .edu strong { display: block; color: var(--ink); }
 .edu span { font-size: .9rem; color: var(--muted); }
@@ -278,6 +279,7 @@ div.cert-badge { display: grid; place-items: center; color: #fff; font-weight: 8
 .cred-btn:hover { background: var(--ink); color: #fff; }
 .course .cred-btn { margin-top: 0; }
 
+.cert-badge-dim { opacity: .55; filter: grayscale(.35); }
 .cert-pending { background: transparent; border-style: dashed; box-shadow: none; }
 .cert-badge-pending { background: #fff; border: 2px dashed #94a3b8; color: var(--ink-2) !important; font-size: .85rem; }
 .pending-pill { display: inline-flex; align-items: center; gap: .35rem; margin-top: .5rem; padding: .25rem .7rem; border-radius: 999px; background: #fef3c7; color: #92400e; font-size: .78rem; font-weight: 600; }
